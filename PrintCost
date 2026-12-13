@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <!-- Wichtig für die korrekte Darstellung auf dem iPhone -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Meine App</title>
+
+  <!-- Web-App-Einstellungen für iPhone/iPad -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Meine App">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="theme-color" content="#0b5cad">
+
+  <!-- Icon für den Home-Bildschirm des iPhones -->
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+
+  <!-- Web-App-Manifest -->
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Meine App</h1>
+    <p>Zähler: <strong id="zaehler">0</strong></p>
+    <button id="plus">+1</button>
+    <button id="reset">Zurücksetzen</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
